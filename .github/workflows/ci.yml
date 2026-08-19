@@ -15,7 +15,7 @@ jobs:
     name: Lean mechanization
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: mechanization
@@ -28,7 +28,7 @@ jobs:
     name: Paper
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Install TeX dependencies
         run: |
           sudo apt-get update

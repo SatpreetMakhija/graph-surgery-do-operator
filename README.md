@@ -15,11 +15,9 @@ functional accounts of a hard intervention. If `Graph(F)` extracts the actual
 dependencies of a mechanism family and `F^ι` replaces targeted mechanisms by
 constants, then
 
-\[
-  \operatorname{Graph}(F^\iota)
-  =
-  \operatorname{Surg}(\operatorname{Graph}(F), T_\iota).
-\]
+<p align="center">
+  <strong>Graph(<em>F</em><sup>ι</sup>) = Surg(Graph(<em>F</em>), <em>T</em><sub>ι</sub>).</strong>
+</p>
 
 The Lean theorem is
 [`CausalCapabilities.DoSemantics.dependencyGraph_replace`](mechanization/CausalCapabilities/DoSemantics/Correspondence.lean).
