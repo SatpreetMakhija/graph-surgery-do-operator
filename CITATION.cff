@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this paper or mechanization, please cite the paper below."
+title: "Graph Surgery and the Do-Operator: paper and Lean 4 mechanization"
+type: software
+authors:
+  - family-names: Makhija
+    given-names: Satpreet
+    affiliation: Ashoka University
+version: 1.0.0
+date-released: 2026-08-19
+repository-code: "https://github.com/SatpreetMakhija/graph-surgery-do-operator"
+url: "https://arxiv.org/abs/2608.17634"
+license: CC-BY-4.0
+keywords:
+  - structural causal models
+  - interventions
+  - do-operator
+  - graph surgery
+  - Lean 4
+abstract: >-
+  Paper sources and Lean 4 mechanization of the correspondence between graph
+  surgery and constant mechanism replacement for deterministic structural
+  causal models.
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2608.17634"
+    description: arXiv-issued DOI
+  - type: url
+    value: "https://arxiv.org/abs/2608.17634"
+    description: arXiv record
+preferred-citation:
+  type: article
+  title: "Graph Surgery and the Do-Operator: A Precise Correspondence for Acyclic Structural Causal Models"
+  authors:
+    - family-names: Makhija
+      given-names: Satpreet
+  year: 2026
+  doi: "10.48550/arXiv.2608.17634"
+  url: "https://arxiv.org/abs/2608.17634"

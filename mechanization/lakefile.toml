@@ -1,0 +1,15 @@
+name = "GraphSurgeryDoOperator"
+version = "1.0.0"
+defaultTargets = ["CausalCapabilities"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "Causalean"
+git = "https://github.com/Jiyuan-Tan/CausalForge.git"
+rev = "222c7d17e483342a29c2bb6b644fde5f92b7b9d3"
+
+[[lean_lib]]
+name = "CausalCapabilities"

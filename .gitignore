@@ -1,0 +1,29 @@
+.DS_Store
+**/.DS_Store
+
+# Lean/Lake build products and editor state
+mechanization/.lake/
+*.olean
+*.ilean
+*.c
+*.o
+*.trace
+/.vscode/
+/.idea/
+
+# LaTeX intermediates and generated bundles
+paper/build/
+paper/output/
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+
+# Local scratch files
+tmp/
+*.swp
+*~
