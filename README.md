@@ -74,6 +74,12 @@ reported dependencies of the headline theorems are limited to Lean's standard
 logical principles `propext`, `Classical.choice`, and `Quot.sound` as
 applicable.
 
+## Funding
+
+This work was supported by the Anusandhan National Research Foundation (ANRF),
+Government of India, under the Prime Minister Early Career Research Grant
+ANRF/ECRG/2025/001136/ENS.
+
 ## License
 
 Except for the explicitly identified third-party LaTeX support files, the
