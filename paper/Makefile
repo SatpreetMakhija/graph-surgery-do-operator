@@ -2,6 +2,7 @@ LATEXMK ?= latexmk
 NAME := do-operator-semantics
 BUILD := build
 ARXIV_OUT := output/arxiv
+ARXIV_STAGE := $(ARXIV_OUT)/staging
 
 .PHONY: all check arxiv clean
 
@@ -21,10 +22,17 @@ check: all
 
 arxiv: all
 	mkdir -p $(ARXIV_OUT)
-	cp $(BUILD)/$(NAME).bbl main.bbl
+	rm -rf $(ARXIV_STAGE)
+	mkdir -p $(ARXIV_STAGE)/anc/lean-mechanization
+	cp main.tex references.bib llncs.cls splncs04.bst $(ARXIV_STAGE)/
+	cp $(BUILD)/$(NAME).bbl $(ARXIV_STAGE)/main.bbl
+	rsync -a --exclude='.lake/' --exclude='.DS_Store' \
+		../mechanization/ $(ARXIV_STAGE)/anc/lean-mechanization/
+	cp ../LICENSE $(ARXIV_STAGE)/anc/lean-mechanization/LICENSE
 	COPYFILE_DISABLE=1 tar -czf $(ARXIV_OUT)/$(NAME)-source.tar.gz \
-		main.tex main.bbl llncs.cls
-	rm -f main.bbl
+		-C $(ARXIV_STAGE) \
+		main.tex main.bbl references.bib llncs.cls splncs04.bst anc
+	rm -rf $(ARXIV_STAGE)
 
 clean:
 	$(LATEXMK) -C -outdir=$(BUILD) -jobname=$(NAME) main.tex

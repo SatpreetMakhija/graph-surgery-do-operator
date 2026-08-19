@@ -25,5 +25,9 @@ Build an arXiv upload archive with:
 make arxiv
 ```
 
-The source archive is written under `output/arxiv/`. Both paper figures are
-drawn directly in TikZ; there are no external figure assets.
+The source archive is written under `output/arxiv/`. It contains the five
+paper-processing files at its root and a clean, dependency-pinned snapshot of
+the Lean project under `anc/lean-mechanization/`, following arXiv's ancillary
+file convention. Build products, downloaded dependencies, Git metadata, and
+the compiled PDF are excluded. Both paper figures are drawn directly in TikZ;
+there are no external figure assets.

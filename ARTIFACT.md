@@ -76,7 +76,9 @@ make check
 
 The resulting file is `paper/do-operator-semantics.pdf`. To create an arXiv
 source bundle, run `make arxiv`; the tarball is written below `paper/output/`
-and is intentionally not tracked.
+and is intentionally not tracked. The bundle places a clean snapshot of this
+Lean project under `anc/lean-mechanization/`, so arXiv preserves the code as
+version-specific ancillary material without treating it as a TeX input.
 
 ## Clean rebuild
 
